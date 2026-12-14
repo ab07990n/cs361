@@ -1,0 +1,53 @@
+CS 361 SML TESTS
+
+[PASS] sum_three_five = 8
+[PASS] double 222 = 444
+[PASS] max3 (3, 2, 2) = 3
+[PASS] max3 (~5, ~2, ~9) = ~2
+[PASS] factorial 0 = 1 (base case)
+[PASS] factorial 5 = 120
+[PASS] factorial 10 = 3628800
+[PASS] gcd (12, 30) = 6
+[PASS] gcd (126, 2357) = 1
+[PASS] gcd (125, 56345) = 5
+[PASS] tuple #1 t1 = 1
+[PASS] tuple #2 (#2 t2) = 6
+[PASS] tuple #3 t3 = "nine"
+[PASS] concat ([1, 2], [3, 4, 5])
+[PASS] concat ([], [1, 2]) left empty
+[PASS] concat ([1, 2], []) right empty
+[PASS] list_length [] = 0 (empty list)
+[PASS] list_length [1, 2, 3] = 3
+[PASS] doubleall [] = []
+[PASS] doubleall [1, 3, 5, 7] = [2, 6, 10, 14]
+[PASS] reverse_list [] = []
+[PASS] reverse_list [1, 2, 3] = [3, 2, 1]
+[PASS] reverse_list on real list (polymorphic)
+[PASS] apply_fn (square, [2, 3, 4]) = [4, 9, 16]
+[PASS] apply_fn (double, [1, 3, 5, 7]) = [2, 6, 10, 14]
+[PASS] exp_curried 2 0 = 1
+[PASS] powers_of_3 4 = 81
+[PASS] powers_of_10 3 = 1000
+[PASS] natint Zero = 0
+[PASS] natint (intnat 3) = 3
+[PASS] plus (intnat 2) (intnat 3) = intnat 5
+[PASS] times (intnat 3) (intnat 4) = intnat 12
+[PASS] times (intnat 5) Zero = Zero
+[PASS] label Tree1 = 3
+[PASS] left_subtree Tree1 = btempty
+[PASS] label (right_subtree Tree3) = 12
+[PASS] label btempty raises label_has_nil_argument
+[PASS] lookup (Tree, 6) = true
+[PASS] lookup (Tree, 1) = false
+[PASS] lookup (Tree, 8) = true
+[PASS] lookup (Tree, 9) = false
+[PASS] lookup (btempty, 6) = false
+[PASS] inorder Tree = [2, 3, 5, 6, 7, 8]
+[PASS] preorder Tree = [2, 3, 7, 6, 5, 8]
+[PASS] postorder Tree = [5, 6, 8, 7, 3, 2]
+[PASS] inorder Expression
+[PASS] preorder Expression
+[PASS] postorder Expression
+===========================================
+ALL SML TESTS PASSED
+===========================================

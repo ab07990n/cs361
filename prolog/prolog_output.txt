@@ -1,0 +1,51 @@
+CS 361 PROLOG TESTS
+
+[PASS] likes(john, mary) succeeds
+[PASS] likes(mary, X) finds [sue, tom]
+[PASS] likes(john, sue) fails under closed-world assumption
+[PASS] g(victoria, george5) is true
+[PASS] g(victoria, X) finds [george5]
+[PASS] g(george5, elizabeth2) is true
+[PASS] g(victoria, elizabeth2) is false
+[PASS] talkswith(bob, mary) is true
+[PASS] talkswith(bob, allen) is false
+[PASS] talkswith(Who, allen) finds [mary] (no self-match)
+[PASS] f(0, 1) boundary case
+[PASS] f(7, 5) positive case
+[PASS] f(-2, _) fails for negative input
+[PASS] double_val(6, 12)
+[PASS] factorial(0, 1) base case
+[PASS] factorial(4, 24)
+[PASS] factorial(5, 120)
+[PASS] fib(0, 1) base case
+[PASS] fib(1, 1) base case
+[PASS] fib(5, 8) recursive case
+[PASS] my_member(b, [a,b,c]) succeeds
+[PASS] my_member(z, [a,b,c]) fails
+[PASS] my_member(_, []) fails on empty list
+[PASS] my_append([english, russian], [spanish], L)
+[PASS] my_append([], [1,2], [1,2]) empty prefix
+[PASS] bsort([5, 2, 3, 1], [1, 2, 3, 5])
+[PASS] bsort([], []) empty list edge case
+[PASS] bsort([1, 2, 3], [1, 2, 3]) already sorted
+[PASS] bsort([3, 1, 3, 2], [1, 2, 3, 3]) with duplicates
+[PASS] f_cut(0, 1) succeeds
+[PASS] f_cut(10, 5) succeeds
+[PASS] f_cut(0, 5) fails cleanly
+-------------------------------------------
+Trace Output: factorial(4, X)
+-------------------------------------------
+ T Call: factorial(4, _G173)
+ T Call: factorial(3, _L131)
+ T Call: factorial(2, _L144)
+ T Call: factorial(1, _L157)
+ T Call: factorial(0, _L170)
+ T Exit: factorial(0, 1)
+ T Exit: factorial(1, 1)
+ T Exit: factorial(2, 2)
+ T Exit: factorial(3, 6)
+ T Exit: factorial(4, 24)
+Result: factorial(4, 24)
+===========================================
+ALL PROLOG TESTS PASSED
+===========================================
